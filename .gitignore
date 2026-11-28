@@ -6,3 +6,5 @@ packages/
 __pycache__/
 *.pyc
 *.replaced
+
+.private/
